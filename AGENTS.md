@@ -35,6 +35,11 @@
 
 - CHANGELOG.md 的提交哈希仅在版本更新提交时统一回填。日常提交保留 `pending`，不要每次提交后回填，也不要为回填单独创建提交。
 
+## 仓库同步
+
+- 每次推送时通过 `origin` 同步更新 GitHub（`Procyon-Nan/Edu-3D-Lab`）和 Gitee（`gpnu/lab-iot-virtual`）的同名分支。推送后核对两端分支的提交哈希与本地一致。
+- 双推送地址保存在本地 Git 配置中。新克隆的工作区首次推送前，使用 `git remote get-url --push --all origin` 核对并补齐两个推送地址。
+
 ## 代码结构
 
 ```text
