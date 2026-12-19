@@ -71,6 +71,12 @@ Edu-3D-Lab/
 │   │       │   └── blocks.webp  book.webp  circuit.webp  esp.webp  industrial.webp  robot.webp  rover.webp
 │   │       ├── components/
 │   │       │   └── Brand.vue  ThemeToggle.vue
+│   │       ├── portal/
+│   │       │   ├── AccountsView.vue  AssignmentsView.vue  ClassesView.vue  CoursesView.vue
+│   │       │   ├── EntitlementsView.vue  GateStates.vue  GradingItemCard.vue  GradingReplayPanel.vue
+│   │       │   ├── GradingView.vue  HomeView.vue  LabProductPicker.vue  MembershipEditor.vue  Portal.vue
+│   │       │   ├── ProjectsView.vue  SceneStarterDialog.vue  StatisticsView.vue  TemplatesView.vue  lib.ts
+│   │       │   └── portal.css
 │   │       ├── session/
 │   │       │   ├── AssistantPanel.vue  Experiment.vue  ProjectNameDialog.vue  assessment.ts  assets.ts
 │   │       │   ├── assistant.ts  bootstrap.ts  digest.ts  errors.ts  labels.ts  run-port.ts  runtime.ts
