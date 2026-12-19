@@ -193,7 +193,19 @@ Edu-3D-Lab/
 │   ├── microblocks-lab/
 │   │   └── DESIGN.md  package.json
 │   └── robot-lab/
-│       └── DESIGN.md  package.json
+│       ├── DESIGN.md  package.json  tsconfig.json
+│       └── src/
+│           ├── catalog.ts  format.ts  index.ts  mount.ts  product.ts  selection.ts  store.ts  styles.css
+│           ├── assembly/
+│           │   └── geometry.ts  index.ts  mounts.ts  replace.ts  resolve.ts  snap.ts
+│           ├── components/
+│           │   ├── AssemblyPanel.vue  ConnectionsSection.vue  ControlPanel.vue  InspectorPanel.vue
+│           │   ├── LibraryPanel.vue  ParametersSection.vue  PoseSection.vue  ReplacementSection.vue
+│           │   └── TelemetryPanel.vue
+│           ├── control/
+│           │   └── channels.ts  mapping.ts
+│           └── experiments/
+│               └── observation.ts
 ├── server/
 │   ├── DESIGN.md  package.json  持久化与事务.md
 │   ├── ai/
