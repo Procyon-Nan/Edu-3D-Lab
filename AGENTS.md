@@ -60,23 +60,36 @@ Edu-3D-Lab/
 │   │       └── validation/
 │   │           └── input.ts
 │   ├── web/
-│   │   ├── DESIGN.md  package.json
+│   │   ├── DESIGN.md  index.html  package.json  tsconfig.json  vite.config.ts
 │   │   ├── public/
-│   │   │   └── lab-resources.js
+│   │   │   └── lab-resources.js  lab.svg
 │   │   └── src/
-│   │       ├── products.ts  starters.ts
+│   │       ├── App.vue  main.ts  products.ts  starters.ts  style.css
 │   │       ├── api/
 │   │       │   └── index.ts
 │   │       ├── art/
 │   │       │   └── blocks.webp  book.webp  circuit.webp  esp.webp  industrial.webp  robot.webp  rover.webp
 │   │       ├── components/
 │   │       │   └── Brand.vue  ThemeToggle.vue
+│   │       ├── platform/
+│   │       │   ├── Platform.vue  asset-catalog.ts  course-runtime.ts  device-scene.ts  platform.css  pose.ts
+│   │       │   ├── runtime.ts  shared.ts
+│   │       │   ├── components/
+│   │       │   │   ├── DesignEditor.vue  DeviceAssemblyEditor.vue  DeviceColliderEditor.vue
+│   │       │   │   ├── DeviceParametersEditor.vue  DeviceTestBench.vue  DeviceViewport.vue  JointEditor.vue
+│   │       │   │   └── NativeDateTimeField.vue  ParameterMapEditor.vue  PoseEditor.vue  ProgramEditor.vue
+│   │       │   └── views/
+│   │       │       ├── PlatformAccounts.vue  PlatformAi.vue  PlatformCourseEditor.vue  PlatformCourses.vue
+│   │       │       ├── PlatformDeviceEditor.vue  PlatformDevices.vue  PlatformGrants.vue  PlatformOverview.vue
+│   │       │       └── PlatformTenants.vue
 │   │       ├── portal/
 │   │       │   ├── AccountsView.vue  AssignmentsView.vue  ClassesView.vue  CoursesView.vue
 │   │       │   ├── EntitlementsView.vue  GateStates.vue  GradingItemCard.vue  GradingReplayPanel.vue
 │   │       │   ├── GradingView.vue  HomeView.vue  LabProductPicker.vue  MembershipEditor.vue  Portal.vue
 │   │       │   ├── ProjectsView.vue  SceneStarterDialog.vue  StatisticsView.vue  TemplatesView.vue  lib.ts
 │   │       │   └── portal.css
+│   │       ├── router/
+│   │       │   └── index.ts
 │   │       ├── session/
 │   │       │   ├── AssistantPanel.vue  Experiment.vue  ProjectNameDialog.vue  assessment.ts  assets.ts
 │   │       │   ├── assistant.ts  bootstrap.ts  digest.ts  errors.ts  labels.ts  run-port.ts  runtime.ts

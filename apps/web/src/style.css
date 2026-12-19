@@ -1,0 +1,11 @@
+h1, h2, h3, h4, p, figure { margin: 0; }
+a { color: inherit; }
+#app { min-height: 100dvh; }
+:root {
+  --paper: var(--ui-color-surface);
+  --ink: var(--ui-color-text-strong);
+  --sub: var(--ui-color-text-muted);
+  --blue: var(--ui-color-accent);
+  --action: var(--ui-color-accent);
+  --danger: var(--ui-color-danger);
+}
