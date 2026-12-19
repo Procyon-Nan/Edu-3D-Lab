@@ -1,0 +1,20 @@
+{
+  "name": "@edu/workbench",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/device-model": "workspace:*",
+    "@edu/ui": "workspace:*",
+    "@edu/engine": "workspace:*",
+    "vue": "catalog:",
+    "lucide-vue-next": "catalog:"
+  }
+}

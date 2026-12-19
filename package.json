@@ -1,0 +1,33 @@
+{
+  "name": "edu-3d-lab",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev --concurrency=4",
+    "db:migrate": "node --env-file-if-exists=.env --import tsx server/migrations/run.ts",
+    "typecheck": "turbo run typecheck --concurrency=4",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "build": "node --import tsx tools/assets/verify.ts && turbo run build --concurrency=4 && node tools/release/assemble.mjs",
+    "start": "node --env-file-if-exists=.env dist/start.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.0",
+    "@types/node": "^24.19.0",
+    "esbuild": "^0.28.0",
+    "eslint": "^9.39.0",
+    "eslint-plugin-vue": "^10.12.0",
+    "tsx": "^4.21.0",
+    "turbo": "^2.11.0",
+    "typescript": "5.9.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.0",
+    "vue-eslint-parser": "^10.4.0",
+    "vue-tsc": "^3.4.0"
+  }
+}

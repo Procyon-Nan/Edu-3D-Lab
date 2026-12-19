@@ -1,0 +1,16 @@
+{
+  "name": "@edu/tests",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/engine": "workspace:*",
+    "@edu/assets": "workspace:*",
+    "vitest": "^4.1.0",
+    "@playwright/test": "^1.65.0"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "@edu/server",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./platform": "./platform/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "node ../tools/release/bundle.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.1000.0",
+    "@aws-sdk/s3-request-presigner": "^3.1000.0",
+    "@edu/assets": "workspace:*",
+    "@edu/contracts": "workspace:*",
+    "@edu/server-ai": "workspace:*",
+    "@edu/server-catalog": "workspace:*",
+    "@edu/server-entitlements": "workspace:*",
+    "@edu/server-identity": "workspace:*",
+    "@edu/server-projects": "workspace:*",
+    "@edu/server-teaching": "workspace:*",
+    "bullmq": "catalog:",
+    "ioredis": "catalog:",
+    "mammoth": "^1.13.1",
+    "pg": "catalog:"
+  },
+  "devDependencies": {
+    "@types/pg": "catalog:"
+  }
+}

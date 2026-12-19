@@ -1,0 +1,20 @@
+{
+  "name": "@edu/microblocks-lab",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/ui": "workspace:*",
+    "@edu/workbench": "workspace:*",
+    "@edu/runtimes": "workspace:*",
+    "vue": "catalog:",
+    "lucide-vue-next": "catalog:"
+  }
+}

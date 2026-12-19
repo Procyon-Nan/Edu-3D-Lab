@@ -1,0 +1,21 @@
+{
+  "name": "@edu/runtimes",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/assets": "workspace:*",
+    "@edu/contracts": "workspace:*",
+    "@edu/device-model": "workspace:*",
+    "@live-codes/clang-wasm": "0.3.0",
+    "@wasm-idle/llvm-core": "1.6.0",
+    "@micropython/micropython-webassembly-browser": "1.30.0-preview.323",
+    "binaryen": "132.0.0"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "@edu/web",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit",
+    "dev": "node ../../tools/wasm/prepare.mjs && vite",
+    "build": "node ../../tools/wasm/prepare.mjs && vite build"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/device-model": "workspace:*",
+    "@edu/engine": "workspace:*",
+    "@edu/renderer": "workspace:*",
+    "@edu/simulation": "workspace:*",
+    "@edu/ui": "workspace:*",
+    "@edu/workbench": "workspace:*",
+    "@edu/ai-tools": "workspace:*",
+    "@edu/robot-lab": "workspace:*",
+    "@edu/esp32-lab": "workspace:*",
+    "@edu/circuit-lab": "workspace:*",
+    "@edu/industrial-lab": "workspace:*",
+    "@edu/microblocks-lab": "workspace:*",
+    "@edu/course": "workspace:*",
+    "@edu/assets": "workspace:*",
+    "vue": "catalog:",
+    "lucide-vue-next": "catalog:",
+    "vue-router": "^4.6.5",
+    "pinia": "^3.0.4"
+  },
+  "devDependencies": {
+    "vite": "catalog:",
+    "@vitejs/plugin-vue": "^6.0.0"
+  }
+}

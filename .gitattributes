@@ -1,0 +1,15 @@
+*.sh text eol=lf
+*.sql text eol=lf
+*.wasm binary
+*.glb binary
+*.webp binary
+
+# 离线生成文件按清单的字节数和 SHA-256 校验。
+packages/runtimes/boardie/assets/boardie-runtime.mjs binary
+packages/runtimes/boardie/assets/boardie-compiler.js binary
+products/microblocks-lab/vendor/microblocks-editor/editor.html binary
+
+# 补丁上下文以空格起始，许可文件保留上游原文。
+packages/runtimes/boardie/native/patches/boardie-worker.patch text eol=lf whitespace=-blank-at-eol,-space-before-tab
+products/microblocks-lab/vendor/microblocks-editor/LICENSE -text whitespace=cr-at-eol
+"products/microblocks-lab/vendor/microblocks-editor/Mozilla Public License, version 2.0.html" -text whitespace=cr-at-eol,-blank-at-eol

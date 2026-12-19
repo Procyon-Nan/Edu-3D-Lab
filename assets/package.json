@@ -1,0 +1,17 @@
+{
+  "name": "@edu/assets",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./models": "./src/models.ts",
+    "./esp32": "./src/esp32Pins.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*"
+  }
+}

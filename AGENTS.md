@@ -44,59 +44,88 @@
 
 ```text
 Edu-3D-Lab/
-├── .gitignore
-├── AGENTS.md
-├── DESIGN.md
+├── .gitattributes  .gitignore  AGENTS.md  CHANGELOG.md  DESIGN.md  README.md
+├── eslint.config.js  package.json  pnpm-lock.yaml  pnpm-workspace.yaml  tsconfig.base.json
+├── turbo.json
 ├── apps/
+│   ├── DESIGN.md
 │   ├── api/
-│   │   └── 接口契约.md
+│   │   └── DESIGN.md  package.json  接口契约.md
 │   ├── web/
+│   │   └── DESIGN.md  package.json
 │   └── worker/
+│       └── DESIGN.md  package.json
 ├── assets/
+│   └── DESIGN.md  package.json
 ├── doc/
-│   ├── 详细架构.md
-│   └── 产品与架构决策.md
+│   └── DESIGN.md  产品与架构决策.md  详细架构.md
 ├── infra/
+│   └── DESIGN.md
 ├── packages/
-│   ├── 模块接口.md
+│   ├── DESIGN.md  模块接口.md
 │   ├── ai-tools/
+│   │   └── DESIGN.md  package.json
 │   ├── circuit-solver/
+│   │   └── DESIGN.md  package.json
 │   ├── contracts/
-│   │   └── 项目与设备模型.md
+│   │   └── DESIGN.md  package.json  项目与设备模型.md
 │   ├── device-model/
+│   │   └── DESIGN.md  package.json
 │   ├── engine/
+│   │   └── DESIGN.md  package.json
 │   ├── physics/
+│   │   └── DESIGN.md  package.json
 │   ├── renderer/
+│   │   └── DESIGN.md  package.json
 │   ├── runtimes/
+│   │   ├── DESIGN.md  package.json
 │   │   ├── arduino/
+│   │   │   └── DESIGN.md
 │   │   ├── boardie/
+│   │   │   └── DESIGN.md
 │   │   └── micropython/
+│   │       └── DESIGN.md
 │   ├── simulation/
-│   │   └── 运行时协议.md
+│   │   └── DESIGN.md  package.json  运行时协议.md
 │   ├── ui/
+│   │   └── DESIGN.md  package.json
 │   └── workbench/
+│       └── DESIGN.md  package.json
 ├── products/
+│   ├── DESIGN.md
 │   ├── circuit-lab/
+│   │   └── DESIGN.md  package.json
 │   ├── course/
+│   │   └── DESIGN.md  package.json
 │   ├── esp32-lab/
+│   │   └── DESIGN.md  package.json
 │   ├── industrial-lab/
+│   │   └── DESIGN.md  package.json
 │   ├── microblocks-lab/
+│   │   └── DESIGN.md  package.json
 │   └── robot-lab/
+│       └── DESIGN.md  package.json
 ├── server/
-│   ├── 持久化与事务.md
+│   ├── DESIGN.md  package.json  持久化与事务.md
 │   ├── ai/
+│   │   └── DESIGN.md  package.json
 │   ├── catalog/
+│   │   └── DESIGN.md  package.json
 │   ├── entitlements/
+│   │   └── DESIGN.md  package.json
 │   ├── identity/
+│   │   └── DESIGN.md  package.json
 │   ├── projects/
+│   │   └── DESIGN.md  package.json
 │   └── teaching/
+│       └── DESIGN.md  package.json
 ├── tests/
-├── tools/
-├── README.md
-└── CHANGELOG.md
+│   └── DESIGN.md  package.json
+└── tools/
+    └── DESIGN.md
 ```
 
-树中每个目录都包含一份 `DESIGN.md`，子目录的同名文件在树中统一省略。目录树记录当前已落地文件，规划中的目录与文件标注「规划中」。新增、删除、移动或重命名文件时同步更新本节。
+树中同一目录下的文件可并排列出，连续的单一子目录合并显示。各模块的 `DESIGN.md` 说明该模块的职责与验收要求。目录树记录当前已落地文件，规划中的目录与文件标注「规划中」。新增、删除、移动或重命名文件时同步更新本节。
 
 ## 模块协作
 

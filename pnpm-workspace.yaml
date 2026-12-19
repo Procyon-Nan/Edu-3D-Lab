@@ -1,0 +1,27 @@
+packages:
+  - apps/*
+  - packages/*
+  - products/*
+  - server
+  - server/*
+  - '!server/dist'
+  - assets
+  - tools
+  - tests
+
+catalog:
+  vue: ^3.5.46
+  vite: ^7.3.8
+  lucide-vue-next: ^0.577.0
+  '@nestjs/common': ^11.2.0
+  '@nestjs/core': ^11.2.0
+  '@types/pg': ^8.15.0
+  pg: ^8.22.0
+  zod: ^4.6.0
+  bullmq: ^5.81.0
+  ioredis: ^5.9.0
+
+allowBuilds:
+  esbuild: true
+  '@nestjs/core': false
+  msgpackr-extract: false

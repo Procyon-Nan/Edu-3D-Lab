@@ -1,0 +1,17 @@
+{
+  "name": "@edu/circuit-solver",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/assets": "workspace:*",
+    "@edu/contracts": "workspace:*",
+    "@edu/device-model": "workspace:*"
+  }
+}

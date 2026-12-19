@@ -1,0 +1,20 @@
+{
+  "name": "@edu/course",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/assets": "workspace:*",
+    "@edu/contracts": "workspace:*",
+    "@edu/ui": "workspace:*",
+    "@edu/workbench": "workspace:*",
+    "vue": "catalog:",
+    "lucide-vue-next": "catalog:"
+  }
+}

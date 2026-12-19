@@ -7,6 +7,7 @@
 node_modules/
 .turbo/
 dist/
+/apps/web/public/toolchain/
 coverage/
 *.tsbuildinfo
 *.log

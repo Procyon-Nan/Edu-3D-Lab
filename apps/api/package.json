@@ -1,0 +1,25 @@
+{
+  "name": "@edu/api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "node --env-file-if-exists=../../.env --watch --import tsx src/main.ts",
+    "build": "node ../../tools/release/bundle.mjs"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/server": "workspace:*",
+    "@nestjs/common": "catalog:",
+    "@nestjs/core": "catalog:",
+    "@nestjs/platform-express": "^11.2.0",
+    "express": "^5.2.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.5",
+    "@types/multer": "^2.0.0"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@edu/ai-tools",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@edu/contracts": "workspace:*",
+    "@edu/engine": "workspace:*"
+  }
+}
