@@ -1,0 +1,62 @@
+{
+  "upstream": {
+    "repository": "https://codeberg.org/MicroBlocks/smallvm",
+    "commit": "bd95cde90aea6130565ceb5baf7db1a4331e694d",
+    "ideVersion": "3.0.4-pilot"
+  },
+  "buildScript": "vendor/microblocks-editor/build-editor.mjs",
+  "output": "vendor/microblocks-editor/editor.html",
+  "sha256": "b5f4c5397b2b22c7203048bbb3e8457c449f801aa67c7c110239147897243005",
+  "bytes": 12431806,
+  "embedded": {
+    "scripts": [
+      "ui/elements.js",
+      "lib/webUSBBridges.js",
+      "lib/webUSBSerial.js",
+      "engine/morphic.js",
+      "engine/mb-support.js",
+      "engine/mb-blocks.js",
+      "engine/mb-slots.js",
+      "engine/mb-block-search.js",
+      "engine/mb-code-manager.js",
+      "engine/mb-comm-port.js",
+      "engine/mb-compiler.js",
+      "engine/mb-connection.js",
+      "engine/mb-decompiler.js",
+      "engine/mb-file-picker.js",
+      "engine/mb-firmware.js",
+      "engine/mb-esptool.js",
+      "engine/mb-esptool-stubs.js",
+      "engine/mb-files.js",
+      "engine/mb-function.js",
+      "engine/mb-help-strings.js",
+      "engine/mb-help.js",
+      "engine/mb-library-widgets.js",
+      "engine/mb-boardie.js",
+      "engine/mb-parser.js",
+      "engine/mb-project.js",
+      "engine/mb-specs.js",
+      "engine/mb-tips.js",
+      "engine/mb-editor.js",
+      "ui/ide.js",
+      "ui/menus.js",
+      "ui/buttons.js",
+      "ui/categories.js",
+      "ui/gettext.js",
+      "lib/marked.umd.js",
+      "ui/windows.js",
+      "ui/libraryinfo.js",
+      "ui/filebrowser.js",
+      "ui/graph.js",
+      "lib/usbDfuDevice.js",
+      "engine/flasher.js"
+    ],
+    "excludedScripts": [
+      "engine/mb-autosave.js"
+    ],
+    "translations": 35,
+    "builtInProjects": 130,
+    "builtInLibraries": 245,
+    "images": 65
+  }
+}

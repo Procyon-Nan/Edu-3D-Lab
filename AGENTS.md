@@ -201,7 +201,10 @@ Edu-3D-Lab/
 │   ├── industrial-lab/
 │   │   └── DESIGN.md  package.json
 │   ├── microblocks-lab/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json
+│   │   └── vendor/microblocks-editor/
+│   │       ├── LICENSE  Mozilla Public License, version 2.0.html  SOURCE.md  bridge.js  build-editor.mjs
+│   │       └── editor.html  embed.css  manifest.json  prelude.js
 │   └── robot-lab/
 │       ├── DESIGN.md  package.json  tsconfig.json
 │       └── src/

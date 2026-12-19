@@ -1,0 +1,203 @@
+/* Embedded layout for the narrow workbench editor column. */
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Inter Variable', Inter, 'Noto Sans SC', 'Microsoft YaHei', Arial, sans-serif;
+}
+
+.app-preloader {
+  display: none !important;
+}
+
+/* Top bar: only the platform's language/settings/project menus remain. */
+.top-bar {
+  height: 34px !important;
+  min-height: 34px;
+}
+
+.top-bar__logo,
+.top-bar__title,
+.top-bar__controls {
+  display: none !important;
+}
+
+.top-bar__main-menu {
+  padding: 0 6px !important;
+  gap: 2px !important;
+}
+
+.top-bar__main-menu-button {
+  width: 28px !important;
+  height: 28px !important;
+  padding: 2px !important;
+}
+
+.top-bar__main-menu-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Compact left bar with readable Chinese category names. */
+.workspace__left {
+  width: 88px !important;
+  min-width: 88px !important;
+  max-width: 88px !important;
+  padding-bottom: 20px !important;
+}
+
+.workspace__left::after {
+  display: none !important;
+}
+
+.workspace__collapse-left-btn {
+  display: none !important;
+}
+
+.categories__list {
+  margin-top: 5px !important;
+  padding: 0 0 0 3px !important;
+  gap: 4px !important;
+}
+
+.category-button {
+  height: 23px !important;
+  margin-left: 4px !important;
+  padding: 0 4px 0 6px !important;
+  font-size: 11px !important;
+  border-radius: 4px !important;
+}
+
+.category-button l- {
+  width: 100% !important;
+  font-size: 11px !important;
+  letter-spacing: -0.02em;
+}
+
+.category-button.--is-selected,
+.category-button:hover {
+  margin-left: 0 !important;
+}
+
+.libraries {
+  margin-top: 10px !important;
+  padding: 0 0 0 3px !important;
+}
+
+.libraries__title {
+  margin-left: 4px !important;
+  padding-bottom: 3px !important;
+  font-size: 10px !important;
+}
+
+.libraries__title l- {
+  max-width: 64px !important;
+}
+
+.libraries__add-button-wrapper {
+  margin-top: 6px !important;
+  padding-left: 4px !important;
+}
+
+.libraries__add-button {
+  max-width: 76px !important;
+  height: 20px !important;
+  padding: 0 5px !important;
+  font-size: 10px !important;
+}
+
+.libraries__add-button l- {
+  max-width: 52px !important;
+  font-size: 10px !important;
+}
+
+.libraries__add-button-icon svg {
+  width: 11px;
+  height: 11px;
+}
+
+.libraries__list {
+  margin-top: 6px !important;
+  gap: 4px !important;
+}
+
+.libraries__list .category-button {
+  font-size: 10px !important;
+  height: 22px !important;
+}
+
+/* Bottom tip bar aligned under the canvas. */
+.bottom-bar {
+  height: 22px !important;
+  min-height: 22px !important;
+  padding-left: 88px !important;
+}
+
+.bottom-bar .tips {
+  height: 22px !important;
+  padding-left: 6px !important;
+  font-size: 10px !important;
+}
+
+.tips__title,
+.tips__content {
+  height: 18px !important;
+  font-size: 10px !important;
+}
+
+.tips__icon img {
+  height: 12px !important;
+}
+
+/* Script controls: zoom buttons stay, platform history owns undo/redo. */
+.scripts-pane-controls {
+  right: 6px !important;
+  bottom: 26px !important;
+  height: 24px !important;
+  padding: 3px 5px !important;
+  gap: 4px !important;
+}
+
+.scripts-pane-controls .top-bar__separator {
+  display: none !important;
+}
+
+.scripts-pane-controls__button.--undo,
+.scripts-pane-controls__button.--redo {
+  display: none !important;
+}
+
+/* Floating windows must fit inside the narrow iframe. */
+.window {
+  max-width: calc(100vw - 12px);
+  max-height: calc(100vh - 12px);
+}
+
+.window__top {
+  height: 28px !important;
+  padding: 2px 6px 2px 8px !important;
+  gap: 8px !important;
+}
+
+.window__title {
+  font-size: 12px !important;
+}
+
+.window .ui,
+.window__browser {
+  font-size: 12px;
+}
+
+.overlay__title {
+  font-size: 15px !important;
+}
+
+.overlay__subtitle {
+  font-size: 12px !important;
+}
