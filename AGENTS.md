@@ -60,7 +60,25 @@ Edu-3D-Lab/
 │   │       └── validation/
 │   │           └── input.ts
 │   ├── web/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json
+│   │   ├── public/
+│   │   │   └── lab-resources.js
+│   │   └── src/
+│   │       ├── products.ts  starters.ts
+│   │       ├── api/
+│   │       │   └── index.ts
+│   │       ├── art/
+│   │       │   └── blocks.webp  book.webp  circuit.webp  esp.webp  industrial.webp  robot.webp  rover.webp
+│   │       ├── components/
+│   │       │   └── Brand.vue  ThemeToggle.vue
+│   │       ├── session/
+│   │       │   ├── AssistantPanel.vue  Experiment.vue  ProjectNameDialog.vue  assessment.ts  assets.ts
+│   │       │   ├── assistant.ts  bootstrap.ts  digest.ts  errors.ts  labels.ts  run-port.ts  runtime.ts
+│   │       │   └── save-session.ts  toolchain-cache.ts  view-adapter.ts
+│   │       ├── stores/
+│   │       │   └── session.ts  theme.ts
+│   │       └── views/
+│   │           └── SignIn.vue
 │   └── worker/
 │       ├── DESIGN.md  package.json  tsconfig.json
 │       └── src/
