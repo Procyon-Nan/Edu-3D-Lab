@@ -187,7 +187,17 @@ Edu-3D-Lab/
 │   ├── course/
 │   │   └── DESIGN.md  package.json
 │   ├── esp32-lab/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── index.ts  labels.ts  store.ts
+│   │       ├── board/
+│   │       │   └── channels.ts  discover.ts  pins.ts
+│   │       ├── editor/
+│   │       │   └── codemirror.ts  dependencies.ts  diagnostics.ts
+│   │       ├── languages/
+│   │       │   └── examples.ts  languages.ts
+│   │       └── tools/
+│   │           └── BoardTool.vue  DebugTool.vue  ExampleDialog.vue  ProgramEditor.vue
 │   ├── industrial-lab/
 │   │   └── DESIGN.md  package.json
 │   ├── microblocks-lab/
