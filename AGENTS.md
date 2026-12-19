@@ -116,7 +116,7 @@ Edu-3D-Lab/
 │       ├── assembly.ts  breadboard.ts  dependencies.ts  device.ts  digest.ts  esp32Pins.ts  index.ts
 │       └── manifest.ts  modelHelpers.ts  models.ts  pose.ts  refs.ts  types.ts  visual.ts
 ├── doc/
-│   └── DESIGN.md  产品与架构决策.md  详细架构.md
+│   └── DESIGN.md  交付验收.md  产品与架构决策.md  详细架构.md
 ├── infra/
 │   ├── DESIGN.md
 │   ├── config/
@@ -429,5 +429,6 @@ Edu-3D-Lab/
 | [详细架构](doc/详细架构.md) | 六份详细设计的入口、运行拓扑、服务端端口与工程实施规范 |
 | [工程总装与并行开发](DESIGN.md) | 各目录设计入口、依赖方向、共享文件归属 |
 | [联调与交接](doc/DESIGN.md) | 联调样例、跨模块验证和交接内容 |
+| [交付验收](doc/交付验收.md) | 正式归档、教学流程、性能与容量实测记录 |
 | [README](README.md) | 工程状态、开发调试、构建、正式运行和发布说明 |
 | [CHANGELOG](CHANGELOG.md) | 各版本的变更记录 |
