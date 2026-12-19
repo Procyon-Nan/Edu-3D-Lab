@@ -50,11 +50,21 @@ Edu-3D-Lab/
 ├── apps/
 │   ├── DESIGN.md
 │   ├── api/
-│   │   └── DESIGN.md  package.json  接口契约.md
+│   │   ├── DESIGN.md  package.json  tsconfig.json  接口契约.md
+│   │   └── src/
+│   │       ├── app.ts  main.ts  tokens.ts
+│   │       ├── controllers/
+│   │       │   └── api.controller.ts  health.controller.ts
+│   │       ├── transport/
+│   │       │   └── errors.ts  http.ts  routes.ts  session.ts  stream.ts
+│   │       └── validation/
+│   │           └── input.ts
 │   ├── web/
 │   │   └── DESIGN.md  package.json
 │   └── worker/
-│       └── DESIGN.md  package.json
+│       ├── DESIGN.md  package.json  tsconfig.json
+│       └── src/
+│           └── index.ts  log.ts  main.ts
 ├── assets/
 │   ├── DESIGN.md  package.json  tsconfig.json
 │   ├── definitions/
@@ -250,7 +260,7 @@ Edu-3D-Lab/
 │           └── experiments/
 │               └── observation.ts
 ├── server/
-│   ├── DESIGN.md  package.json  持久化与事务.md
+│   ├── DESIGN.md  package.json  tsconfig.json  持久化与事务.md
 │   ├── ai/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   ├── migrations/
@@ -283,6 +293,9 @@ Edu-3D-Lab/
 │   │       │   └── builtin.ts
 │   │       └── knowledge/
 │   │           └── index.ts  search.ts  tokenize.ts
+│   ├── composition/src/
+│   │   ├── accounts.ts  ai.ts  catalog.ts  classroom.ts  http.ts  index.ts  reports.ts  requests.ts
+│   │   └── server.ts  worker-service.ts
 │   ├── entitlements/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   ├── migrations/
@@ -300,6 +313,12 @@ Edu-3D-Lab/
 │   │   └── src/
 │   │       ├── accounts.ts  classes.ts  db.ts  errors.ts  index.ts  internal.ts  pagination.ts
 │   │       └── password.ts  platform.ts  service.ts  types.ts  validation.ts
+│   ├── migrations/
+│   │   ├── run.ts
+│   │   ├── sql/
+│   │   │   └── 0001_outbox.sql
+│   │   └── src/
+│   │       └── index.ts  order.ts  runner.ts
 │   ├── platform/
 │   │   ├── index.ts
 │   │   └── src/
@@ -321,6 +340,8 @@ Edu-3D-Lab/
 │   │   └── src/
 │   │       ├── db.ts  digest.ts  errors.ts  index.ts  policy.ts  ports.ts  service.ts  store.ts
 │   │       └── teaching.ts  types.ts
+│   ├── src/
+│   │   └── index.ts
 │   └── teaching/
 │       ├── DESIGN.md  package.json  tsconfig.json
 │       ├── migrations/
@@ -334,6 +355,8 @@ Edu-3D-Lab/
     ├── DESIGN.md
     ├── assets/
     │   └── README.md  verify.ts
+    ├── release/
+    │   └── bundle.mjs
     └── wasm/
         └── README.md  prepare.mjs  toolchains.mjs  verify.mjs
 ```

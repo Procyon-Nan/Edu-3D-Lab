@@ -12,6 +12,10 @@
 
 | 调用 | 输入和输出 |
 | --- | --- |
+| `GET /platform/setup`、`POST /platform/setup` | 首次部署查询初始化状态，原子创建拥有全部三种角色的首个平台账号及会话 |
+| `GET /platform/accounts`、`POST /platform/accounts`、`PUT /platform/accounts/:id/roles` | 运营人员查看、创建平台账号并分配角色 |
+| `GET /platform/tenants`、`POST /platform/tenants` | 运营人员选择院校，开通院校及首位校管 |
+| `GET /accounts`、`POST /accounts/import`、`PUT /accounts/:id` | 校管查看账号，创建、导入和更新本校成员的账号与角色 |
 | `POST /platform/session`、`GET /platform/session`、`DELETE /platform/session` | 使用平台账号建立、查询或结束平台会话 |
 | `GET /platform/ai/providers`、`POST /platform/ai/providers`、`PUT /platform/ai/providers/:id` | 运营人员查询、添加或编辑供应商及模型列表，密钥只接受写入 |
 | `GET /platform/ai/models`、`PUT /platform/ai/models` | 运营人员读取或保存实验助手、压缩和批阅的模型选择 |
@@ -22,6 +26,7 @@
 | `GET /entitlements` | 院校管理员查询本校有效权益、各项来源和有效期 |
 | `GET /classes`、`GET /assignments` | 返回当前身份可访问的班级与作业列表。院校管理员可查全校，任课教师可查任教班级的全部已发布作业和对应发布人 |
 | `POST /classes/import` | 院校管理员批量导入本校教学班、学生名单和任教关系 |
+| `DELETE /classes/:id/teachers/:memberId` | 院校管理员撤销该成员在本班的任教关系。下一次请求按现有任教关系检查权限 |
 | `GET /assignments/:id/projects` | 按班级管理权限查询本次发布的学生项目与提交状态 |
 | `GET /templates`、`GET /templates/:id` | 列出本人模板，加载选定模板的内容和当前修订 |
 | `POST /templates`、`PUT /templates/:id` | 教师或院校管理员创建、改编或更新本人的个人模板 |
@@ -30,8 +35,10 @@
 | `POST /platform/devices/:id/publish`、`GET /platform/device-publications/:id` | 提交指定修订的发布任务，查询进度及正式资产引用 |
 | `GET /platform/courses`、`GET /platform/courses/:id` | 教研人员列出课程草稿并读取选定草稿的修订和章节 |
 | `POST /platform/courses`、`PUT /platform/courses/:id`、`POST /platform/courses/:id/publish` | 平台教研人员维护草稿并生成可供授权的课程版本 |
+| `GET /devices` | 院校在产品有效期内分页获取设备工作台发布的各设备最新定义。内置设备由浏览器随应用加载，已保存项目通过原版本引用读取旧定义 |
 | `GET /courses/:id`、`GET /assets/:id/versions/:version` | 返回授权后的课程版本或资产访问描述 |
 | `GET /courses`、`GET /projects` | 查询有权使用的课程和本人的项目 |
+| `POST /courses/:id/chapters/:chapterId/open` | 按版本继续或创建当前成员的章节自学项目 |
 | `POST /projects`、`GET /projects/:id` | 创建项目或取得 `ProjectRecord`、编辑策略和资源清单。按班级管理权限读取已提交作品时附带基础批阅结果 |
 | `PUT /projects/:id` | `ProjectWrite`，成功返回新修订号 |
 | `POST /projects/:id/report`、`GET /projects/:id/report` | 上传返回固定内容引用，读取时按项目及绑定版本返回访问地址 |
