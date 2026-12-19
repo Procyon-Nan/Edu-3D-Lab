@@ -75,7 +75,9 @@ Edu-3D-Lab/
 ├── packages/
 │   ├── DESIGN.md  模块接口.md
 │   ├── ai-tools/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       └── edit.ts  executor.ts  index.ts  read.ts  registry.ts  state.ts  types.ts
 │   ├── circuit-solver/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   └── src/
@@ -250,7 +252,21 @@ Edu-3D-Lab/
 ├── server/
 │   ├── DESIGN.md  package.json  持久化与事务.md
 │   ├── ai/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── migrations/
+│   │   │   └── 0001_ai.sql  0002_ai_tool_call_ids.sql
+│   │   └── src/
+│   │       ├── db.ts  errors.ts  index.ts  module.ts  types.ts
+│   │       ├── agent/
+│   │       │   └── conversations.ts  loop.ts  state.ts
+│   │       ├── context/
+│   │       │   └── compaction.ts  prompt.ts  target.ts
+│   │       ├── models/
+│   │       │   └── crypto.ts  provider.ts  stream.ts
+│   │       ├── reviews/
+│   │       │   └── review.ts
+│   │       └── tools/
+│   │           └── executor.ts  registry.ts
 │   ├── catalog/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   ├── migrations/
