@@ -199,7 +199,17 @@ Edu-3D-Lab/
 │   │       └── tools/
 │   │           └── BoardTool.vue  DebugTool.vue  ExampleDialog.vue  ProgramEditor.vue
 │   ├── industrial-lab/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── index.ts  product.ts
+│   │       ├── layout/
+│   │       │   └── JointPanel.vue  LayoutTool.vue  MaterialPanel.vue  MountPanel.vue  assembly.ts
+│   │       ├── monitor/
+│   │       │   └── MonitorPanel.vue  engine.ts
+│   │       ├── process/
+│   │       │   └── JointTargetsEditor.vue  ProcessEditor.vue  commands.ts  config.ts  plan.ts
+│   │       └── shared/
+│   │           └── controller.ts  devices.ts  geometry.ts
 │   ├── microblocks-lab/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   ├── src/
