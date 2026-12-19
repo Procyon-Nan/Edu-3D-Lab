@@ -169,7 +169,21 @@ Edu-3D-Lab/
 ├── products/
 │   ├── DESIGN.md
 │   ├── circuit-lab/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── channels.ts  index.ts  model.ts  store.ts
+│   │       ├── diagnostics/
+│   │       │   └── DiagnosticsPanel.vue  MeasurementsPanel.vue  diagnose.ts
+│   │       ├── instruments/
+│   │       │   ├── GeneratorPanel.vue  InstrumentsPanel.vue  LogicPanel.vue  LogicPlot.vue
+│   │       │   ├── MultimeterPanel.vue  PowerSupplyPanel.vue  ScopePanel.vue  ScopePlot.vue  plot.ts
+│   │       │   └── sampling.ts  sources.ts
+│   │       ├── schematic/
+│   │       │   └── SchematicPanel.vue  layout.ts
+│   │       ├── ui/
+│   │       │   └── StoreNotice.vue  context.ts  mount.ts
+│   │       └── wiring/
+│   │           └── BreadboardPanel.vue  PartsPanel.vue  WiringPanel.vue  breadboard.ts
 │   ├── course/
 │   │   └── DESIGN.md  package.json
 │   ├── esp32-lab/
