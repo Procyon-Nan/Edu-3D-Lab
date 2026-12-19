@@ -185,7 +185,17 @@ Edu-3D-Lab/
 │   │       └── wiring/
 │   │           └── BreadboardPanel.vue  PartsPanel.vue  WiringPanel.vue  breadboard.ts
 │   ├── course/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── index.ts  session.ts
+│   │       ├── assessment/
+│   │       │   └── CourseCriteria.vue  CriteriaEditor.vue  criteria.ts
+│   │       ├── author/
+│   │       │   └── CourseAuthor.vue  draft.ts
+│   │       ├── links/
+│   │       │   └── targets.ts  validation.ts
+│   │       └── reader/
+│   │           └── CourseReader.vue
 │   ├── esp32-lab/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   └── src/
