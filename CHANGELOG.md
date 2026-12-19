@@ -2,6 +2,7 @@
 
 ## 2026-12-19 version:0.0.1
 
+- pending: 建立设备与装配模型，登记 40 个设备定义、4 个内置场景和 4 门课程，提供资源校验工具。
 - pending: 统一项目、设备、仿真、教学、AI 与 API 契约，明确模块接口和输入校验。
 - pending: 建立 pnpm 工作区和统一锁文件，配置 Turbo、类型检查及 Git 资源属性，支持三个常驻开发进程并行启动。
 - pending: 合并 Gitee 仓库的初始化历史，在 AGENTS.md 中记录 GitHub 与 Gitee 的同步推送约定。

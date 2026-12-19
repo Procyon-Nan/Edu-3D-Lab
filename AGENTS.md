@@ -56,7 +56,18 @@ Edu-3D-Lab/
 │   └── worker/
 │       └── DESIGN.md  package.json
 ├── assets/
-│   └── DESIGN.md  package.json
+│   ├── DESIGN.md  package.json  tsconfig.json
+│   ├── definitions/
+│   │   ├── arm.ts  breadboard.ts  conveyor.ts  electronics.ts  esp32.ts  index.ts  industrial.ts
+│   │   └── libraries.ts  models.ts  motors.ts  passives.ts  robot.ts  sensors.ts  track.ts
+│   ├── materials/
+│   │   └── display.ts  materials.ts  visuals.ts
+│   ├── scenes/
+│   │   ├── circuit.ts  course.ts  helpers.ts  index.ts  industrial.ts  lessons.ts  robot-blocks.ts
+│   │   └── robot.ts
+│   └── src/
+│       ├── assembly.ts  breadboard.ts  dependencies.ts  device.ts  digest.ts  esp32Pins.ts  index.ts
+│       └── manifest.ts  modelHelpers.ts  models.ts  pose.ts  refs.ts  types.ts  visual.ts
 ├── doc/
 │   └── DESIGN.md  产品与架构决策.md  详细架构.md
 ├── infra/
@@ -73,7 +84,12 @@ Edu-3D-Lab/
 │   │       ├── agent.ts  api.ts  assembly.ts  commands.ts  errors.ts  fixtures.ts  index.ts  metrics.ts
 │   │       └── project.ts  simulation.ts  teaching.ts  validation.ts
 │   ├── device-model/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── connections.ts  definition.ts  errors.ts  index.ts  measurements.ts  motor-coupling.ts
+│   │       ├── path.ts  pose.ts  resolve.ts  signals.ts
+│   │       └── behaviors/
+│   │           └── index.ts  led.ts  motor.ts  readers.ts  reflectance.ts  registry.ts  types.ts
 │   ├── engine/
 │   │   └── DESIGN.md  package.json
 │   ├── physics/
@@ -125,7 +141,9 @@ Edu-3D-Lab/
 ├── tests/
 │   └── DESIGN.md  package.json
 └── tools/
-    └── DESIGN.md
+    ├── DESIGN.md
+    └── assets/
+        └── README.md  verify.ts
 ```
 
 树中同一目录下的文件可并排列出，连续的单一子目录合并显示。各模块的 `DESIGN.md` 说明该模块的职责与验收要求。目录树记录当前已落地文件，规划中的目录与文件标注「规划中」。新增、删除、移动或重命名文件时同步更新本节。
