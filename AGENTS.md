@@ -115,9 +115,33 @@ Edu-3D-Lab/
 │   ├── simulation/
 │   │   └── DESIGN.md  package.json  运行时协议.md
 │   ├── ui/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── index.ts  style.css  theme.ts  types.ts
+│   │       ├── controls/
+│   │       │   ├── NumericField.vue  UiButton.vue  UiCheckbox.vue  UiInput.vue  UiMenu.vue  UiSelect.vue
+│   │       │   └── UiSlider.vue  UiSwitch.vue  UiTextarea.vue  UiThemeToggle.vue  UiToolButton.vue
+│   │       ├── feedback/
+│   │       │   └── UiBusyState.vue  UiEmptyState.vue  UiErrorState.vue  UiSaveStatus.vue  UiSpinner.vue
+│   │       ├── internal/
+│   │       │   └── attrs.ts  scrollLock.ts
+│   │       ├── panels/
+│   │       │   ├── SplitPane.vue  UiCollapsible.vue  UiDialog.vue  UiDivider.vue  UiPanel.vue
+│   │       │   └── UiReadonlyHint.vue  UiTabs.vue
+│   │       └── plots/
+│   │           ├── DigitalTimingPlot.vue  SignalLegend.vue  SignalPlot.vue  SignalReadout.vue  draw.ts
+│   │           ├── palette.ts  scale.ts  types.ts  useChartCanvas.ts  useChartInteraction.ts
+│   │           └── useChartPointer.ts
 │   └── workbench/
-│       └── DESIGN.md  package.json
+│       ├── DESIGN.md  package.json  tsconfig.json
+│       └── src/
+│           ├── format.ts  host.ts  index.ts  parameters.ts  registry.ts  session.ts  signal.ts  state.ts
+│           ├── tree.ts
+│           ├── debug/
+│           │   └── export.ts  signal-labels.ts
+│           └── shell/
+│               ├── DebugPanel.vue  ExperimentGuide.vue  ParametersPanel.vue  SceneTree.vue  ToolHost.vue
+│               └── Workbench.vue
 ├── products/
 │   ├── DESIGN.md
 │   ├── circuit-lab/
