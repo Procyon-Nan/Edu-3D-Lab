@@ -111,13 +111,27 @@ Edu-3D-Lab/
 │   │       ├── binding.ts  builtin.ts  index.ts  math.ts  overlays.ts  palette.ts  picking.ts
 │   │       └── power-supply-display.ts  resources.ts  routing.ts  types.ts  viewport.ts  wires.ts
 │   ├── runtimes/
-│   │   ├── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   ├── arduino/
-│   │   │   └── DESIGN.md
+│   │   │   ├── DESIGN.md  asyncify.ts  compiler.ts  core.ts  diagnostics.ts  esp32.ts  imports.ts
+│   │   │   ├── index.ts  libraries.ts  machine.ts  sketch.ts
+│   │   │   └── scripts/
+│   │   │       └── prepare-toolchain.mjs
 │   │   ├── boardie/
-│   │   │   └── DESIGN.md
-│   │   └── micropython/
-│   │       └── DESIGN.md
+│   │   │   ├── DESIGN.md  compile.ts  index.ts  io.ts  vm.ts
+│   │   │   ├── assets/
+│   │   │   │   └── boardie-compiler.js  boardie-runtime.mjs  boardie-runtime.wasm  manifest.json
+│   │   │   ├── native/
+│   │   │   │   ├── boardie_worker.c  boardie_worker.h  compiler-exports.js  compiler-shim.js
+│   │   │   │   └── patches/
+│   │   │   │       └── boardie-worker.patch
+│   │   │   └── scripts/
+│   │   │       └── build-boardie.mjs
+│   │   ├── micropython/
+│   │   │   ├── DESIGN.md  adapter.ts  clock.ts  diagnostics.ts  index.ts  machine.ts
+│   │   │   └── official-runtime.d.ts  resources.ts
+│   │   └── src/
+│   │       └── board.ts  host.ts  index.ts  languages.ts  protocol.ts
 │   ├── simulation/
 │   │   └── DESIGN.md  package.json  运行时协议.md
 │   ├── ui/
@@ -180,8 +194,10 @@ Edu-3D-Lab/
 │   └── DESIGN.md  engine.test.ts  package.json  tsconfig.json
 └── tools/
     ├── DESIGN.md
-    └── assets/
-        └── README.md  verify.ts
+    ├── assets/
+    │   └── README.md  verify.ts
+    └── wasm/
+        └── README.md  prepare.mjs  toolchains.mjs  verify.mjs
 ```
 
 树中同一目录下的文件可并排列出，连续的单一子目录合并显示。各模块的 `DESIGN.md` 说明该模块的职责与验收要求。目录树记录当前已落地文件，规划中的目录与文件标注「规划中」。新增、删除、移动或重命名文件时同步更新本节。

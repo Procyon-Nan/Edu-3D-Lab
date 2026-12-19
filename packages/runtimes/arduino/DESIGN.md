@@ -16,3 +16,19 @@
 ## 验收
 
 覆盖多文件草图、函数原型、支持库与缺失库、编译错误定位、延时和无延时循环。固定机房 PC 测首次加载、冷编译、单文件改动后的耗时、峰值内存和断网重跑。工具链构建由 [工程工具](../../../tools/DESIGN.md) 交付。
+
+## 实现与实测记录
+
+`index.ts` 导出 `ArduinoAdapter`、`createArduinoAdapter`、`preloadArduinoToolchain`、`clearArduinoCompilerCache` 以及诊断和编译单元类型。`sketch.ts` 合并入口目录中的 `.ino` 并生成函数原型。`libraries.ts` 解析锁定库与头文件。`compiler.ts` 管理编译和缓存。`imports.ts`、`machine.ts` 桥接 `BoardIO` 与切片挂起。
+
+开发和构建自动准备 `@live-codes/clang-wasm@0.3.0` 中的 Clang、wasm-ld、memfs 和 WASI sysroot，并在 `/toolchain/arduino/` 提供本地文件。可用 `node packages/runtimes/arduino/scripts/prepare-toolchain.mjs` 单独准备。加载完成后，页面保有编译器、核心目标文件和 Binaryen，可以断网修改源文件并重新编译。
+
+Binaryen Asyncify 让硬件读写、休眠、串口传输和切片边界交还执行权。普通循环在 `loop()` 或 `yield()` 处让出执行权，内部死循环可由宿主终止 Worker。编译单元按源码、语言、编译选项、核心和库及工具链版本缓存。
+
+### 虚拟硬件范围
+
+- `core.ts` 提供 Arduino C++ 基础接口，支持多文件草图、GPIO、ADC、PWM、串口、定时与虚拟舵机。`Servo.h` 的角度和脉宽写入产生 50 Hz 控制脉冲。I²C 接入颜色传感器。SPI 头文件可用于编译和发送总线请求，现有教学资产中没有可返回数据的 SPI 从设备。
+- `esp32.ts` 采用 [Arduino-ESP32 3.3.5 的 LEDC 接口](https://github.com/espressif/arduino-esp32/blob/3.3.5/cores/esp32/esp32-hal-ledc.h)，支持按引脚或通道绑定、写占空比、读值、改频率和解绑。使用 [ESP32 的 16 个通道和 1 到 20 位分辨率](https://docs.espressif.com/projects/arduino-esp32/en/latest/api/ledc.html)。共享通道的引脚同步输出，允许输出的引脚由 `@edu/assets/esp32` 决定。
+- [定时唤醒接口](https://github.com/espressif/esp-idf/blob/v5.5.1/components/esp_hw_support/include/esp_sleep.h)提供 `esp_sleep_enable_timer_wakeup`、`esp_light_sleep_start` 和 `esp_sleep_get_wakeup_cause`，按仿真时钟执行定时轻睡眠。模型只处理定时唤醒。
+
+浏览器端实测见[交付验收记录](../../../doc/交付验收.md)。

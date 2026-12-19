@@ -1,0 +1,96 @@
+{
+  "upstream": {
+    "repository": "https://codeberg.org/MicroBlocks/smallvm.git",
+    "commit": "bd95cde90aea6130565ceb5baf7db1a4331e694d"
+  },
+  "emscripten": "4.0.15",
+  "memoryBytes": 16777216,
+  "build": {
+    "script": "scripts/build-boardie.mjs",
+    "patch": "native/patches/boardie-worker.patch"
+  },
+  "files": {
+    "boardie-runtime.mjs": {
+      "bytes": 20318,
+      "sha256": "213686f04dde2506db2cda2d56da0c73852059cb0fedab426146a3a8e1ac78c4"
+    },
+    "boardie-runtime.wasm": {
+      "bytes": 117941,
+      "sha256": "7358f420dc3a514908d4c59bc8059bf02e083d9335afed9e7ba2724cb642e1e4"
+    },
+    "boardie-compiler.js": {
+      "bytes": 901488,
+      "sha256": "75c6abdee6f370b2dc009eb1bd0cc0b81fb03fd03059b85c4336dfae1aebbe04"
+    }
+  },
+  "workerAdaptation": {
+    "clock": "host slice seconds -> C simulation microseconds; sleeps return exact host wake times",
+    "io": {
+      "available": [
+        "digitalRead",
+        "digitalWrite",
+        "digitalSet",
+        "digitalClear",
+        "analogRead (BoardIO 0..1 ratio -> VM 0..1023 counts)",
+        "analogWrite (VM 0..1023 -> BoardIO 0..1 duty at 78125 Hz)",
+        "[io:hasServo]",
+        "[io:setServo] (50 Hz, usecs/20000 duty; usecs <= 0 writes low without pwmHz)",
+        "i2cSet/i2cGet and [sensors:i2cRead]/[sensors:i2cWrite] on I2C0",
+        "spiSend/spiRecv and [sensors:spiExchange] on SPI0"
+      ],
+      "suspendedBy": "interpreter task status waiting_host; pending opcode/primitive re-executes after BoardIO read/write/transfer reply"
+    },
+    "output": {
+      "callback": "Module.boardieOutput -> BoardieAdapterOptions.onOutput (line-normalized)",
+      "sources": [
+        "sayIt",
+        "graphIt/logData",
+        "outputString VM debug output",
+        "Emscripten print/printErr"
+      ],
+      "streams": [
+        "stdout",
+        "stderr"
+      ]
+    },
+    "unsupportedPrimitiveSets": [
+      "file",
+      "net",
+      "serial",
+      "tft"
+    ],
+    "inertPrimitives": [
+      "buttonA/buttonB",
+      "tone/dac",
+      "setUserLED",
+      "analogPins/digitalPins (return 0)",
+      "5x5 display primitives update internal bits only (no host surface)",
+      "TFT display surface"
+    ],
+    "unsupportedPrimitives": [
+      "sensors:acceleration",
+      "sensors:temperature",
+      "sensors:tiltX",
+      "sensors:tiltY",
+      "sensors:tiltZ",
+      "sensors:touchRead",
+      "sensors:readDHT",
+      "sensors:microphone",
+      "sensors:i2cExists",
+      "sensors:i2cSetClockSpeed",
+      "sensors:i2cSetPins"
+    ],
+    "notes": [
+      "Core data/math/control/variable primitives and 5x5 display bit primitives remain registered; display state is not exposed to BoardIO.",
+      "sensors primitive set registers only I2C/SPI blocks; acceleration, temperature, tiltX/Y/Z, touchRead, readDHT and microphone are omitted so calls fault with primitiveNotImplemented and a locatable runtime diagnostic instead of fixed readings.",
+      "Unregistered primitive sets and primitives make programs fault with primitiveNotImplemented.",
+      "I2C transfers start with address << 1 for writes and (address << 1) | 1 for reads; i2cGet performs a register-pointer write transfer followed by a read transfer.",
+      "I2C read blocks determine the requested count from their list/byte array and slice the host reply; BoardRequest transfer has no length field.",
+      "BoardRequest transfer has no I2C stop/repeated-start flag or SPI speed/mode/bit-order fields; i2cWrite stop is ignored and [sensors:spiSetup] is accepted as a no-op.",
+      "Pin endpoints default to IO<pin>; bus endpoints are I2C0 and SPI0.",
+      "say/log/debug output is delivered through the Worker callback; serial blocks remain unregistered and IDE serial frames are not bridged.",
+      "A per-slice instruction budget suspends busy loops and returns boundary for pause/step/stop; the task waiting on a host reply is resumed before other runnable tasks.",
+      "Compiled chunks use the upstream GNUBLOCKS RAM code store (48 KiB half-space)."
+    ]
+  }
+}
