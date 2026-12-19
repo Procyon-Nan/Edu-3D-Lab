@@ -68,7 +68,10 @@ Edu-3D-Lab/
 │   ├── circuit-solver/
 │   │   └── DESIGN.md  package.json
 │   ├── contracts/
-│   │   └── DESIGN.md  package.json  项目与设备模型.md
+│   │   ├── DESIGN.md  package.json  tsconfig.json  项目与设备模型.md
+│   │   └── src/
+│   │       ├── agent.ts  api.ts  assembly.ts  commands.ts  errors.ts  fixtures.ts  index.ts  metrics.ts
+│   │       └── project.ts  simulation.ts  teaching.ts  validation.ts
 │   ├── device-model/
 │   │   └── DESIGN.md  package.json
 │   ├── engine/

@@ -25,7 +25,7 @@
 
 - `EditCommand` 以 `kind` 区分增删设备、改参数、位姿、连接、程序和选中语言，携带目标 ID 与精确载荷。`RunAction` 包含 `start / pause / resume / step / stop / restart`。运行交互用 `Interaction` 传递对象、输入名和值，实际生效时刻与顺序由调度 Worker 记录。
 - `RunFrame` 包含 `runId, tick, time, poses, signals, diagnostics`。消息携带运行标识与顺序号，测量批次含通道、单位、样本时间和有效性。`ProgramSlice` 传入 `runId, boardId, from, until, inputs`，返回带时间的写入、下次唤醒、诊断及本轮让出原因。
-- `AssignmentPolicy` 包含 `language, lockHardware, assistantMode, requireReport, aiReview`。`assistantMode` 为 `off / guide / full`。`AssignmentRelease` 固定发布 ID、模板内容、策略、评分条件和资产清单。`ProjectWrite` 携带 `expectedRevision, design, report?`，`submit` 另带稳定请求标识。
+- `AssignmentPolicy` 包含 `language, lockHardware, assistantMode, requireReport, aiReview, assessmentSeconds`。`assistantMode` 为 `off / guide / full`。`AssignmentRelease` 固定发布 ID、模板内容、策略、评分条件和资产清单。`ProjectWrite` 携带 `expectedRevision, design, report?`，`submit` 另带稳定请求标识。
 - `TurnRequest` 指定对话、工作台会话、项目或备课模板、本轮模式和编辑序号。`ConversationView` 与 `HistoryTurn` 用于历史展示。`ToolCall` 与 `ToolResult` 共用 `CallKey`，成功结果按工具名匹配 `ToolOutput`。工具名称、输入输出校验和样例由 `agent` 入口统一导出，见 [对话与后台任务](../../apps/api/接口契约.md)。`ReviewJob` 仅传任务标识、租户和已提交项目引用。
 - 对外错误携带 `code, message, requestId` 和可选字段路径。约定 `REVISION_CONFLICT`、`IDEMPOTENCY_CONFLICT`、`PROJECT_SUBMITTED`、`FORBIDDEN`、`MISSING_ENTITLEMENT` 和 `ASSET_VERSION_MISSING`。应用按错误码分支，界面展示可理解原因。
 
@@ -72,6 +72,7 @@ interface AssignmentPolicy {
   assistantMode: 'off' | 'guide' | 'full'
   requireReport: boolean
   aiReview: boolean
+  assessmentSeconds: number
 }
 
 type Sample =

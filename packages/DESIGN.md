@@ -14,9 +14,12 @@
 | --- | --- | --- |
 | contracts | 基础类型与校验 | 文件格式、跨进程消息、测试样例 |
 | device-model、ui | contracts | 设备解析、无业务状态组件 |
-| engine、renderer、physics、circuit-solver、runtimes | contracts、device-model | 设计快照、画面、计算适配器 |
-| simulation | 设备模型、物理、电路、程序运行时及契约 | 统一仿真控制端口 |
-| workbench | engine、ui、contracts | 工具注册与实验上下文 |
+| engine、renderer | contracts、device-model | 设计快照与三维画面 |
+| circuit-solver | contracts、device-model、@edu/assets/esp32 | 电气网络和虚拟引脚测量能力 |
+| runtimes | contracts、device-model、@edu/assets/esp32 | 虚拟 ESP32 引脚能力与三种语言的运行时 |
+| physics | contracts、device-model、@edu/assets/models | 通过资产的纯数据入口解析已登记版本的机械模型 |
+| simulation | 设备模型、物理、电路、程序运行时、契约及 @edu/assets/models 端口数据 | 统一仿真控制端口 |
+| workbench | engine、ui、contracts、device-model | 工具注册与实验上下文 |
 | products/* | workbench、ui、contracts | 通过工作台使用实验会话，通过 UI 包组合工具面板 |
 | ai-tools | engine、contracts | 受控命令、状态查询与工具结果 |
 
