@@ -133,7 +133,11 @@ Edu-3D-Lab/
 │   │   └── src/
 │   │       └── board.ts  host.ts  index.ts  languages.ts  protocol.ts
 │   ├── simulation/
-│   │   └── DESIGN.md  package.json  运行时协议.md
+│   │   ├── DESIGN.md  package.json  tsconfig.json  运行时协议.md
+│   │   └── src/
+│   │       ├── adapters.ts  client.ts  conventions.ts  coordinator.ts  coordinator.worker.ts
+│   │       ├── diagnostics.ts  index.ts  language.worker.ts  languageProtocol.ts  languageWorkerCore.ts
+│   │       └── motor-drive.ts  programHost.ts  scheduler.ts  sorting.ts
 │   ├── ui/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   └── src/
