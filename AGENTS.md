@@ -299,9 +299,19 @@ Edu-3D-Lab/
 │   │       └── storage/
 │   │           └── s3.ts  types.ts
 │   ├── projects/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── migrations/
+│   │   │   └── 0001_projects.sql  0002_chapters.sql  0003_project_titles.sql
+│   │   └── src/
+│   │       ├── db.ts  digest.ts  errors.ts  index.ts  policy.ts  ports.ts  service.ts  store.ts
+│   │       └── teaching.ts  types.ts
 │   └── teaching/
-│       └── DESIGN.md  package.json
+│       ├── DESIGN.md  package.json  tsconfig.json
+│       ├── migrations/
+│       │   └── 0001_teaching.sql  0002_grades.sql
+│       └── src/
+│           ├── db.ts  errors.ts  grading.ts  index.ts  metrics.ts  pagination.ts  service.ts  store.ts
+│           └── types.ts
 ├── tests/
 │   └── DESIGN.md  engine.test.ts  package.json  tsconfig.json
 └── tools/
