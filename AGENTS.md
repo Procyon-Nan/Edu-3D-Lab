@@ -44,7 +44,7 @@
 
 ```text
 Edu-3D-Lab/
-├── .gitattributes  .gitignore  AGENTS.md  CHANGELOG.md  DESIGN.md  README.md
+├── .env.example  .gitattributes  .gitignore  AGENTS.md  CHANGELOG.md  DESIGN.md  README.md
 ├── eslint.config.js  package.json  pnpm-lock.yaml  pnpm-workspace.yaml  tsconfig.base.json
 ├── turbo.json  vitest.config.ts
 ├── apps/
@@ -118,7 +118,22 @@ Edu-3D-Lab/
 ├── doc/
 │   └── DESIGN.md  产品与架构决策.md  详细架构.md
 ├── infra/
-│   └── DESIGN.md
+│   ├── DESIGN.md
+│   ├── config/
+│   │   └── README.md  config.example  init-dev-env.mjs
+│   ├── deploy/
+│   │   ├── compose.yaml
+│   │   ├── compose/
+│   │   │   ├── minio/
+│   │   │   │   └── create-bucket.sh
+│   │   │   └── postgres/
+│   │   │       └── 10-init-roles.sh
+│   │   ├── nginx/
+│   │   │   └── edu-3d-lab.conf
+│   │   └── systemd/
+│   │       └── edu-3d-lab-api.service  edu-3d-lab-worker@.service
+│   └── ops/
+│       └── healthcheck.mjs  verify.mjs  运行手册.md
 ├── packages/
 │   ├── DESIGN.md  模块接口.md
 │   ├── ai-tools/
@@ -393,7 +408,9 @@ Edu-3D-Lab/
     ├── assets/
     │   └── README.md  verify.ts
     ├── release/
-    │   └── bundle.mjs
+    │   └── assemble.mjs  bundle.mjs
+    ├── start/
+    │   └── index.mjs
     └── wasm/
         └── README.md  prepare.mjs  toolchains.mjs  verify.mjs
 ```

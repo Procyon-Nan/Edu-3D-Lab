@@ -1,0 +1,24 @@
+[Unit]
+Description=Edu-3D-Lab Worker %i
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=edulab
+Group=edulab
+WorkingDirectory=/srv/edu-3d-lab/current
+EnvironmentFile=/etc/edu-3d-lab/edu-3d-lab.env
+ExecStart=/usr/bin/node worker/main.js
+Restart=on-failure
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=60
+LimitNOFILE=65535
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+
+[Install]
+WantedBy=multi-user.target
