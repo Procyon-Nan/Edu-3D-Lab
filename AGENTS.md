@@ -46,7 +46,7 @@
 Edu-3D-Lab/
 ├── .gitattributes  .gitignore  AGENTS.md  CHANGELOG.md  DESIGN.md  README.md
 ├── eslint.config.js  package.json  pnpm-lock.yaml  pnpm-workspace.yaml  tsconfig.base.json
-├── turbo.json
+├── turbo.json  vitest.config.ts
 ├── apps/
 │   ├── DESIGN.md
 │   ├── api/
@@ -91,11 +91,19 @@ Edu-3D-Lab/
 │   │       └── behaviors/
 │   │           └── index.ts  led.ts  motor.ts  readers.ts  reflectance.ts  registry.ts  types.ts
 │   ├── engine/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── engine.ts  errors.ts  history.ts  index.ts  scene.ts  serialization.ts  types.ts
+│   │       └── commands/
+│   │           ├── assembly.ts  change.ts  connection.ts  device.ts  index.ts  initial.ts  part.ts
+│   │           └── program.ts  shared.ts  types.ts
 │   ├── physics/
 │   │   └── DESIGN.md  package.json
 │   ├── renderer/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── binding.ts  builtin.ts  index.ts  math.ts  overlays.ts  palette.ts  picking.ts
+│   │       └── power-supply-display.ts  resources.ts  routing.ts  types.ts  viewport.ts  wires.ts
 │   ├── runtimes/
 │   │   ├── DESIGN.md  package.json
 │   │   ├── arduino/
@@ -139,7 +147,7 @@ Edu-3D-Lab/
 │   └── teaching/
 │       └── DESIGN.md  package.json
 ├── tests/
-│   └── DESIGN.md  package.json
+│   └── DESIGN.md  engine.test.ts  package.json  tsconfig.json
 └── tools/
     ├── DESIGN.md
     └── assets/

@@ -1,0 +1,7 @@
+export { collectAssemblyConnections } from './commands/assembly'
+export { createEngine } from './engine'
+export type { Engine } from './engine'
+export { EngineError } from './errors'
+export type { EngineErrorCode } from './errors'
+export { cloneDesign, deserializeDesign, serializeDesign } from './serialization'
+export type { Dispose, EditContext } from './types'
