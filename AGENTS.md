@@ -201,7 +201,15 @@ Edu-3D-Lab/
 │   ├── industrial-lab/
 │   │   └── DESIGN.md  package.json
 │   ├── microblocks-lab/
-│   │   ├── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── src/
+│   │   │   ├── index.ts  shims.d.ts
+│   │   │   ├── diagnostics/
+│   │   │   │   └── compile.ts  locate.ts
+│   │   │   ├── editor/
+│   │   │   │   └── MicroblocksEditor.vue  asset.ts  bridge.ts  useMicroblocksEditor.ts
+│   │   │   └── format/
+│   │   │       └── ubp.ts
 │   │   └── vendor/microblocks-editor/
 │   │       ├── LICENSE  Mozilla Public License, version 2.0.html  SOURCE.md  bridge.js  build-editor.mjs
 │   │       └── editor.html  embed.css  manifest.json  prelude.js
