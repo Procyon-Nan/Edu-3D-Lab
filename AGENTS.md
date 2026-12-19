@@ -77,7 +77,10 @@ Edu-3D-Lab/
 │   ├── ai-tools/
 │   │   └── DESIGN.md  package.json
 │   ├── circuit-solver/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── activeDevices.ts  activePorts.ts  channels.ts  circuit.ts  digital.ts  first-order.ts
+│   │       └── index.ts  mna.ts  modelSchema.ts  netlist.ts  runtime.ts
 │   ├── contracts/
 │   │   ├── DESIGN.md  package.json  tsconfig.json  项目与设备模型.md
 │   │   └── src/
@@ -98,7 +101,10 @@ Edu-3D-Lab/
 │   │           ├── assembly.ts  change.ts  connection.ts  device.ts  index.ts  initial.ts  part.ts
 │   │           └── program.ts  shared.ts  types.ts
 │   ├── physics/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   └── src/
+│   │       ├── bodies.ts  index.ts  joints.ts  math.ts  mechanicalModels.ts  queries.ts  types.ts
+│   │       └── world.ts
 │   ├── renderer/
 │   │   ├── DESIGN.md  package.json  tsconfig.json
 │   │   └── src/
