@@ -252,11 +252,52 @@ Edu-3D-Lab/
 │   ├── ai/
 │   │   └── DESIGN.md  package.json
 │   ├── catalog/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── migrations/
+│   │   │   └── 0001_catalog.sql
+│   │   └── src/
+│   │       ├── access.ts  db.ts  digest.ts  errors.ts  index.ts  service.ts  types.ts  validation.ts
+│   │       ├── assets/
+│   │       │   └── devices.ts  platform-assets.ts  store.ts  validate.ts
+│   │       ├── delivery/
+│   │       │   └── assets.ts
+│   │       ├── editions/
+│   │       │   └── courses.ts
+│   │       ├── import/
+│   │       │   └── builtin.ts
+│   │       └── knowledge/
+│   │           └── index.ts  search.ts  tokenize.ts
 │   ├── entitlements/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── migrations/
+│   │   │   └── 0001_entitlements.sql
+│   │   └── src/
+│   │       ├── access.ts  db.ts  errors.ts  index.ts  service.ts  types.ts
+│   │       ├── bundles/
+│   │       │   └── index.ts
+│   │       └── grants/
+│   │           └── store.ts
 │   ├── identity/
-│   │   └── DESIGN.md  package.json
+│   │   ├── DESIGN.md  package.json  tsconfig.json
+│   │   ├── migrations/
+│   │   │   └── 0001_identity.sql
+│   │   └── src/
+│   │       ├── accounts.ts  classes.ts  db.ts  errors.ts  index.ts  internal.ts  pagination.ts
+│   │       └── password.ts  platform.ts  service.ts  types.ts  validation.ts
+│   ├── platform/
+│   │   ├── index.ts
+│   │   └── src/
+│   │       ├── config.ts  errors.ts  index.ts
+│   │       ├── db/
+│   │       │   └── transaction-manager.ts
+│   │       ├── outbox/
+│   │       │   └── relay.ts
+│   │       ├── ports/
+│   │       │   └── jobs.ts
+│   │       ├── queue/
+│   │       │   └── bullmq.ts  types.ts
+│   │       └── storage/
+│   │           └── s3.ts  types.ts
 │   ├── projects/
 │   │   └── DESIGN.md  package.json
 │   └── teaching/
